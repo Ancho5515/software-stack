@@ -22,8 +22,7 @@
 
 | 软件 | 简介 | 使用备注 |
 | --- | --- | --- |
-| [Notepad4](https://github.com/zufuliu/notepad4) | 轻量级 Windows 文本及代码编辑器，支持语法高亮、编码转换和文本搜索。 | 侧重启动速度、资源占用及大文件编辑；搭配自研 Notepad4 Sidebar，扩展垂直标签与 Markdown 预览功能。 |
-| [Notepad4 Sidebar](https://github.com/Ancho5515/notepad4-sidebar) | 自研 Notepad4 外部侧边栏辅助工具。 | 通过独立窗口和垂直标签列表管理多个 Notepad4 窗口，并集成 Markdown 渲染与预览功能。 |
+| [Notepad4](https://github.com/zufuliu/notepad4) | 轻量级 Windows 文本及代码编辑器，支持语法高亮、编码转换和文本搜索。 | 侧重启动速度、资源占用及大文件编辑。搭配 Windhawk 的 Notepad4 内嵌侧栏使用。 |
 
 ## 网络与下载
 
@@ -44,6 +43,7 @@
 
 | 软件 | 简介 | 使用备注 |
 | --- | --- | --- |
+| [Windhawk](https://windhawk.net/) | Windows 和应用程序的 Mod 平台。 | 使用自研 Notepad4 内嵌侧栏，在 Notepad4 窗口内切换文档和预览 Markdown。[插件源码](#附录) |
 | [Bitwarden](https://bitwarden.com/) | 开源密码管理器，支持加密保管、密码生成、自动填充及跨设备同步。 | 集中管理账户凭据，使用独立强主密码及多因素认证是建议的安全实践。 |
 | [Snipaste](https://www.snipaste.com/) | 截图、标注和屏幕贴图工具。 | 用于快速截图、信息标记及将参考内容固定在桌面。 |
 | [Ditto](https://ditto-cp.sourceforge.io/) | Windows 剪贴板历史管理工具，支持历史记录搜索和重复粘贴。 | 用于提高文本复制、资料整理和重复输入的效率。 |
@@ -70,3 +70,11 @@
 - 本机安装包、便携发布包和配套依赖存放在 `installers/`，包文件及依赖由 Git 忽略；[清单](installers/清单.md) 和 [SHA-256 校验文档](installers/SHA256SUMS.txt) 纳入版本管理。
 - 自研工具单独标识；尚未明确的项目地址、版本和实现状态不作推断。
 - 不在仓库中存放密码、访问令牌、代理订阅地址等敏感配置。
+
+## 附录
+
+### Windhawk 插件
+
+[Notepad4 内嵌侧栏单文件源码](appendix/windhawk/notepad4-embedded-sidebar.wh.cpp)
+
+下载源码后，在 Windhawk 选择「新建 Mod」并粘贴全文。将源码顶部的 `@include` 改为本机 `Notepad4.exe` 的完整路径，然后编译并启用。已在 Windows 11 x64、Notepad4 26.10.6392 x64 和 Windhawk 1.7.3 上验收。
