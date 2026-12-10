@@ -64,6 +64,12 @@
 | --- | --- | --- |
 | [mpv.net](https://github.com/mpvnet-player/mpv.net) | 基于 mpv 的开源 Windows 视频播放器，提供图形界面与丰富的播放配置。 | 用于日常本地音视频播放，作为 PotPlayer 的轻量化开源替代方案。 |
 
+## 游戏与性能监控
+
+| 软件 | 简介 | 使用备注 |
+| --- | --- | --- |
+| [MSI Afterburner](https://www.msi.com/Landing/afterburner/graphics-cards)（小飞机） + [RTSS](https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/) | 监控游戏帧率、CPU、GPU 和内存，并在游戏内显示实时读数。 | 本机使用 MSI Afterburner 4.6.6 和 RTSS 7.3.5。游戏内布局见[小飞机 HUD 配置与导入](#小飞机-hud-配置与导入)。 |
+
 ## 维护说明
 
 - 本仓库仅记录实际使用的软件及配套工具，不以收录数量为目标。
@@ -79,3 +85,13 @@
 [Notepad4 内嵌侧栏单文件源码](appendix/windhawk/notepad4-embedded-sidebar.wh.cpp)
 
 下载源码后，在 Windhawk 选择「新建 Mod」并粘贴全文。将源码顶部的 `@include` 改为本机 `Notepad4.exe` 的完整路径，然后编译并启用。已在 Windows 11 x64、Notepad4 26.10.6392 x64 和 Windhawk 1.7.3 上验收。
+
+### 小飞机 HUD 配置与导入
+
+下载 [Ancho-HUD-Portable.ovx](appendix/msi-afterburner/Ancho-HUD-Portable.ovx)。这是 RTSS OverlayEditor 的导入包，包含顶部居中的单行布局、中文字形和竖线分隔符。各栏宽度固定，显存和内存以「已用量 / 总量 GB」显示，总量从目标电脑读取。
+
+1. 在目标电脑启动 MSI Afterburner 和 RTSS。
+2. 在 RTSS 点 **Setup → Plugins**，勾选 **OverlayEditor.dll**，再双击它打开编辑器。
+3. 在编辑器点 **Layouts → Import**，选择下载的 `.ovx` 文件。可用 RTSS 自带的 DesktopOverlayHost 预览；预览中的 FPS 是该窗口自己的帧率。
+
+CPU 读数来自 MSI Afterburner，GPU 和内存读数来自 RTSS。双显卡电脑若默认读到核显，在 **Data Sources** 中把 GPU 温度、占用率、显存已用量和显存总量统一选到同一块独显。
