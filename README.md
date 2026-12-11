@@ -8,15 +8,15 @@
 
 | 软件 | 简介 | 使用备注 |
 | --- | --- | --- |
-| [Git](https://git-scm.com/) | 分布式版本控制工具，用于管理代码、文档及项目变更历史。 | 日常项目版本管理，与 GitHub 配合使用。 |
-| [PowerShell](https://github.com/PowerShell/PowerShell) + [Oh My Posh](https://ohmyposh.dev/) | 命令行与脚本自动化环境，搭配可定制的终端提示符。 | PowerShell 负责命令执行和自动化，Oh My Posh 用于展示 Git 状态、路径等上下文信息。 |
-| [WinMerge](https://winmerge.org/) | 开源文件与目录比较、差异分析及合并工具。 | 用于代码、配置文件和目录差异检查，可作为 Beyond Compare 的替代方案。 |
+| [Git](https://git-scm.com/install/windows) | 分布式版本控制工具，用于管理代码、文档及项目变更历史。 | 日常项目版本管理，与 GitHub 配合使用。 |
+| [PowerShell](https://github.com/PowerShell/PowerShell) + [Oh My Posh](https://github.com/JanDeDobbeleer/oh-my-posh) | 命令行与脚本自动化环境，搭配可定制的终端提示符。 | PowerShell 负责命令执行和自动化，Oh My Posh 用于展示 Git 状态、路径等上下文信息。 |
+| [WinMerge](https://winmerge.org/downloads/) | 开源文件与目录比较、差异分析及合并工具。 | 用于代码、配置文件和目录差异检查，可作为 Beyond Compare 的替代方案。 |
 
 ### Oh My Posh 与 PowerShell 模块
 
-- 本机安装的 Oh My Posh `24.8.0` 使用 `onehalf.minimal.omp.json` 主题。主题通过 `session`、`path`、`git` 和 `status` 内置段显示用户与主机名、当前路径、Git 分支与工作区状态，以及上一条命令的退出状态。
-- PowerShell 启动时加载 `posh-vcpkg` `0.0.2`，为 `vcpkg` 提供命令补全。`PSReadLine` `2.4.5` 配置了历史命令预测及补全、撤销和历史搜索快捷键。
-- 用户模块目录另装有 `posh-git` `1.1.0`，可按需导入。
+- Oh My Posh 使用 `onehalf.minimal.omp.json` 主题。主题通过 `session`、`path`、`git` 和 `status` 内置段显示用户与主机名、当前路径、Git 分支与工作区状态，以及上一条命令的退出状态。
+- PowerShell 启动时加载 [posh-vcpkg](https://github.com/microsoft/vcpkg/tree/master/scripts/posh-vcpkg)，为 `vcpkg` 提供命令补全。[PSReadLine](https://www.powershellgallery.com/packages/PSReadLine) 配置了历史命令预测及补全、撤销和历史搜索快捷键。
+- 用户模块目录另装有 [posh-git](https://www.powershellgallery.com/packages/posh-git)，可按需导入。
 
 ## 文本编辑与文档
 
@@ -29,14 +29,14 @@
 | 软件 | 简介 | 使用备注 |
 | --- | --- | --- |
 | [FluxDown](https://github.com/zerx-lab/FluxDown) | 基于 Rust 的多协议下载管理器，支持并行下载、断点续传及浏览器扩展集成。 | 作为 IDM 的替代选择，重点关注浏览器下载接管与网页媒体嗅探能力。 |
-| [Clash Verge](https://github.com/zzzgydi/clash-verge) | 开源图形化网络代理客户端，支持规则分流与代理配置管理。 | 用于日常网络代理及规则管理。 |
-| [Wireshark](https://www.wireshark.org/) | 开源网络协议分析工具，支持数据包捕获、协议解析与过滤。 | 用于网络通信调试、协议分析及故障排查。 |
+| [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev) | 开源图形化网络代理客户端，支持规则分流与代理配置管理。 | 用于日常网络代理及规则管理。 |
+| [Wireshark](https://www.wireshark.org/download.html) | 开源网络协议分析工具，支持数据包捕获、协议解析与过滤。 | 用于网络通信调试、协议分析及故障排查。 |
 
 ## AI 与语言辅助
 
 | 软件 | 简介 | 使用备注 |
 | --- | --- | --- |
-| [ChatGPT](https://chatgpt.com/) | AI 助手，支持自然语言问答、代码辅助、资料分析和文档处理。 | 用于技术研究、编程、信息整理及日常知识查询。 |
+| [ChatGPT](https://chatgpt.com/download/) | AI 助手，支持自然语言问答、代码辅助、资料分析和文档处理。 | 用于技术研究、编程、信息整理及日常知识查询。 |
 | [Codex](https://openai.com/codex/) | 用于编写、审查和验证代码的 AI 编程助手。 | [本机 Skill 与插件清单](appendix/codex/清单.md) |
 | [magpie](https://github.com/yetone/magpie) | AI 编程工具的多账号与订阅额度管理工具，支持账号切换、额度监控及自动切换。 | 主要用于管理多个 Codex 订阅账号，按需使用仅切换 Codex 登录模式，避免将请求经由本地代理转发。 |
 | [水杉输入法](https://github.com/metasequoiaime/msime) | 开源跨平台输入法，支持拼音输入、候选词翻译、个人词库及多设备同步。 | 使用 Rust 版本（Windows 预览版），替代自研 pinyin-gloss，实现输入过程中的英文释义辅助。 |
@@ -45,20 +45,20 @@
 
 | 软件 | 简介 | 使用备注 |
 | --- | --- | --- |
-| [Windhawk](https://windhawk.net/) | Windows 和应用程序的 Mod 平台。 | 使用自研 Notepad4 内嵌侧栏，在 Notepad4 窗口内切换文档和预览 Markdown。[插件源码](#附录) |
-| [Bitwarden](https://bitwarden.com/) | 开源密码管理器，支持加密保管、密码生成、自动填充及跨设备同步。 | 集中管理账户凭据，使用独立强主密码及多因素认证是建议的安全实践。 |
-| [Snipaste](https://www.snipaste.com/) | 截图、标注和屏幕贴图工具。 | 用于快速截图、信息标记及将参考内容固定在桌面。 |
-| [Ditto](https://ditto-cp.sourceforge.io/) | Windows 剪贴板历史管理工具，支持历史记录搜索和重复粘贴。 | 用于提高文本复制、资料整理和重复输入的效率。 |
-| [Listary](https://www.listary.com/) | 轻量级 Windows 文件搜索与快捷启动工具，支持独立文件索引、拼音搜索及文件对话框集成。 | 用于快速查找文件、启动应用，以及通过 Quick Switch 自动同步资源管理器与文件选择对话框的目录。闭源软件，因其综合使用体验暂予保留。 |
-| [7-Zip](https://www.7-zip.org/) | 开源文件压缩与解压工具，支持 7z、ZIP 等格式。 | 用于日常文件打包、压缩与解压。 |
+| [Windhawk](https://windhawk.net/) | Windows 和应用程序的 Mod 平台。 | 本机使用便携版。 [已启用的插件及来源](#windhawk-插件) |
+| [Bitwarden](https://bitwarden.com/download/) | 开源密码管理器，支持加密保管、密码生成、自动填充及跨设备同步。 | 集中管理账户凭据，使用独立强主密码及多因素认证是建议的安全实践。 |
+| [Snipaste](https://www.snipaste.com/download.html) | 截图、标注和屏幕贴图工具。 | 用于快速截图、信息标记及将参考内容固定在桌面。 |
+| [Ditto](https://github.com/sabrogden/Ditto) | Windows 剪贴板历史管理工具，支持历史记录搜索和重复粘贴。 | 用于提高文本复制、资料整理和重复输入的效率。 |
+| [Listary](https://www.listary.com/download) | 轻量级 Windows 文件搜索与快捷启动工具，支持独立文件索引、拼音搜索及文件对话框集成。 | 用于快速查找文件、启动应用，以及通过 Quick Switch 自动同步资源管理器与文件选择对话框的目录。闭源软件，因其综合使用体验暂予保留。 |
+| [7-Zip](https://www.7-zip.org/download.html) | 开源文件压缩与解压工具，支持 7z、ZIP 等格式。 | 用于日常文件打包、压缩与解压。 |
 
 ## 图像浏览与分析
 
 | 软件 | 简介 | 使用备注 |
 | --- | --- | --- |
 | [QuickView](https://github.com/justnullname/QuickView) | 基于 Direct2D 和 C++ 的轻量级开源 Windows 图像浏览工具，支持 GPU 加速。 | 日常普通图片浏览。 |
-| [ImageJ](https://imagej.net/ij/) | 科学图像处理工具，支持 16 位灰度图像、像素值查看及基础测量。 | 部署于现场电脑，主要用于查看相机采集的 16 位图像及快速检查像素数据。 |
-| [Fiji](https://fiji.sc/) | 基于 ImageJ 的科学图像处理发行版，集成丰富的分析插件。 | 部署于研发电脑，用于相机 16 位图像的深入分析、区域统计、图像处理及算法验证。 |
+| [ImageJ](https://imagej.net/ij/download.html) | 科学图像处理工具，支持 16 位灰度图像、像素值查看及基础测量。 | 部署于现场电脑，主要用于查看相机采集的 16 位图像及快速检查像素数据。 |
+| [Fiji](https://imagej.net/software/fiji/downloads) | 基于 ImageJ 的科学图像处理发行版，集成丰富的分析插件。 | 部署于研发电脑，用于相机 16 位图像的深入分析、区域统计、图像处理及算法验证。 |
 
 ## 音视频播放
 
@@ -70,7 +70,7 @@
 
 | 软件 | 简介 | 使用备注 |
 | --- | --- | --- |
-| [MSI Afterburner](https://www.msi.com/Landing/afterburner/graphics-cards)（小飞机） + [RTSS](https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/) | 监控游戏帧率、CPU、GPU 和内存，并在游戏内显示实时读数。 | 本机使用 MSI Afterburner 4.6.6 和 RTSS 7.3.5。游戏内布局见[小飞机 HUD 配置与导入](#小飞机-hud-配置与导入)。 |
+| [MSI Afterburner](https://www.msi.com/Landing/afterburner/graphics-cards)（小飞机） + [RTSS](https://www.guru3d.com/download/rtss-rivatuner-statistics-server-download/) | 监控游戏帧率、CPU、GPU 和内存，并在游戏内显示实时读数。 | 游戏内布局见[小飞机 HUD 配置与导入](#小飞机-hud-配置与导入)。 |
 
 ## 维护说明
 
@@ -84,9 +84,12 @@
 
 ### Windhawk 插件
 
-[Notepad4 内嵌侧栏单文件源码](appendix/windhawk/notepad4-embedded-sidebar.wh.cpp)
+| 插件 | 用途 | 来源 |
+| --- | --- | --- |
+| Notepad4 内嵌侧栏（自研） | 在 Notepad4 窗口内切换文档和预览 Markdown。 | [插件仓库](https://github.com/Ancho5515/notepad4-sidebar) |
+| 农历与节假日日历（Lunar & Holiday Calendar） | 在 Windows 日历中标记节假日和补班。 | [Windhawk 模组源码 · dcsmf](https://github.com/ramensoftware/windhawk-mods/blob/main/mods/chinese-holiday-calendar.wh.cpp) |
 
-下载源码后，在 Windhawk 选择「新建 Mod」并粘贴全文。将源码顶部的 `@include` 改为本机 `Notepad4.exe` 的完整路径，然后编译并启用。已在 Windows 11 x64、Notepad4 26.10.6392 x64 和 Windhawk 1.7.3 上验收。
+侧栏插件的按需下载及更新步骤见[安装包清单](installers/清单.md#依赖与插件)。
 
 ### 小飞机 HUD 配置与导入
 
