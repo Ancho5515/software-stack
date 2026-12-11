@@ -38,7 +38,7 @@
 | --- | --- | --- |
 | [ChatGPT](https://chatgpt.com/) | AI 助手，支持自然语言问答、代码辅助、资料分析和文档处理。 | 用于技术研究、编程、信息整理及日常知识查询。 |
 | [magpie](https://github.com/yetone/magpie) | AI 编程工具的多账号与订阅额度管理工具，支持账号切换、额度监控及自动切换。 | 主要用于管理多个 Codex 订阅账号，按需使用仅切换 Codex 登录模式，避免将请求经由本地代理转发。 |
-| [pinyin-gloss](https://github.com/Ancho5515/pinyin-gloss)（自研） | 输入法外挂翻译工具，在中文输入过程中提供英文释义辅助。 | 设计上与微软拼音配合，保留原有输入习惯，并通过额外的翻译能力减少应用之间的切换。 |
+| [水杉输入法](https://github.com/metasequoiaime/msime) | 开源跨平台输入法，支持拼音输入、候选词翻译、个人词库及多设备同步。 | 使用 Rust 版本（Windows 预览版），替代自研 pinyin-gloss，实现输入过程中的英文释义辅助。 |
 
 ## 安全与桌面效率
 
