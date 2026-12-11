@@ -1,0 +1,46 @@
+allow:
+  tools: [list_apps, list_windows, get_window_state, get_accessibility_tree, check_permissions, start_session, end_session, wait, verify_state, health_report]
+  rules:
+    - tool: click
+      constraints:
+        delivery_mode: {allowed: [background]}
+        scope: {optional: true, allowed: [window]}
+        target: {optional: true, allowed: []}
+    - tool: double_click
+      constraints:
+        delivery_mode: {allowed: [background]}
+        scope: {optional: true, allowed: [window]}
+        target: {optional: true, allowed: []}
+    - tool: right_click
+      constraints:
+        delivery_mode: {allowed: [background]}
+        scope: {optional: true, allowed: [window]}
+        target: {optional: true, allowed: []}
+    - tool: drag
+      constraints:
+        delivery_mode: {allowed: [background]}
+        scope: {optional: true, allowed: [window]}
+        target: {optional: true, allowed: []}
+    - tool: scroll
+      constraints:
+        delivery_mode: {allowed: [background]}
+        scope: {optional: true, allowed: [window]}
+        target: {optional: true, allowed: []}
+    - tool: type_text
+      constraints:
+        delivery_mode: {allowed: [background]}
+        scope: {optional: true, allowed: [window]}
+        target: {optional: true, allowed: []}
+    - tool: press_key
+      constraints:
+        delivery_mode: {allowed: [background]}
+        scope: {optional: true, allowed: [window]}
+        target: {optional: true, allowed: []}
+    - tool: hotkey
+      constraints:
+        delivery_mode: {allowed: [background]}
+        scope: {optional: true, allowed: [window]}
+        target: {optional: true, allowed: []}
+    - tool: set_value
+      constraints:
+        delivery_mode: {allowed: [background]}

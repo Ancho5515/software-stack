@@ -1,0 +1,4 @@
+interface:
+  display_name: "G6PD 药物风险检查"
+  short_description: "根据药名或药品图片筛查 G6PD 溶血风险。"
+  default_prompt: "使用 $g6pd-drug-check 根据这些药名或药品图片成分筛查 G6PD 溶血风险，并用红灯、黄灯或绿灯回答。"

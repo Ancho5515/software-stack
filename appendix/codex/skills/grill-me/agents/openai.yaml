@@ -1,0 +1,4 @@
+interface:
+  display_name: "Grill Me"
+  short_description: "逐项追问并压力测试计划、设计、风险和关键决策细节。"
+  default_prompt: "Use $grill-me to relentlessly stress-test my plan before I build it."

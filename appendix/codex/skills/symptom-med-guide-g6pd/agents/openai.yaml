@@ -1,0 +1,4 @@
+interface:
+  display_name: "症状用药与G6PD指南"
+  short_description: "常见症状分流、用药信息与基础病风险提醒"
+  default_prompt: "Use $symptom-med-guide-g6pd to assess my symptoms, ask one follow-up question at a time, and summarize medication considerations including G6PD and chronic disease cautions."
