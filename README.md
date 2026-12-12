@@ -40,7 +40,7 @@
 | [Codex](https://openai.com/codex/) | 用于编写、审查和验证代码的 AI 编程助手。 | [本机 Skill 与插件清单](appendix/codex/清单.md) |
 | [magpie](https://github.com/yetone/magpie) | AI 编程工具的多账号与订阅额度管理工具，支持账号切换、额度监控及自动切换。 | 主要用于管理多个 Codex 订阅账号，按需使用仅切换 Codex 登录模式，避免将请求经由本地代理转发。 |
 | [codex-reset-windows](https://github.com/Ancho5515/codex-reset-windows)（自研） | Codex Desktop 的 Windows 对话续作工具，支持限额中断后的自动重试及后台恢复选定对话。 | 与 Magpie 配合使用；待 Magpie 原生支持限额中断后的自动续作功能后，将从软件栈中移除。 |
-| [水杉输入法](https://github.com/metasequoiaime/msime) | 开源跨平台输入法，支持拼音输入、候选词翻译、个人词库及多设备同步。 | 使用 Rust 版本（Windows 预览版），替代自研 pinyin-gloss，实现输入过程中的英文释义辅助。 |
+| [水杉输入法](https://github.com/metasequoiaime/msime) | 开源跨平台输入法，支持拼音输入、候选词翻译、个人词库及多设备同步。 | 使用 Rust 版本（Windows 预览版），替代自研 pinyin-gloss，实现输入过程中的英文释义辅助。 [推荐词库及导入说明](#水杉输入法词库) |
 
 ## 安全与桌面效率
 
@@ -82,6 +82,40 @@
 - 不在仓库中存放密码、访问令牌、代理订阅地址等敏感配置。
 
 ## 附录
+
+### 水杉输入法词库
+
+以下为可按需选用的第三方及官方扩展词库，优先保留原生基础词库，补充缺失的日常词汇和专业术语。
+
+#### 通用词库
+
+| 词库 | 用途 |
+| --- | --- |
+| [白霜拼音](https://github.com/gaboolic/rime-frost)（[发布页](https://github.com/gaboolic/rime-frost/releases/latest)） | 优先参考其通用词汇及词频数据。 |
+| [万象拼音词库数据](https://github.com/amzxyz/rime-wanxiang-data) | 通用词汇、多音字及词频优化参考。 |
+| [雾凇拼音](https://github.com/iDvel/rime-ice) | 通用拼音词库；注意与水杉原生词库重复。 |
+| [清华开放中文词库 THUOCL](https://github.com/thunlp/THUOCL) | 按领域补充中文词汇。 |
+| [Lexicon](https://github.com/skrik2/lexicon) | 补充通用词汇及网络用语。 |
+
+#### 专业词库
+
+| 词库 | 用途 |
+| --- | --- |
+| [水杉 AI 与机器学习词库](https://github.com/metasequoiaime/msime-dictionary/tree/main/packs/ai_ml) | AI、大模型及机器学习术语。 |
+| [水杉编程词库](https://github.com/metasequoiaime/msime-dictionary/tree/main/packs/programming) | 编程与软件开发术语。 |
+| [A 股股票名称词库](https://pinyin.sogou.com/dict/detail/index/176291) | 股票名称。 |
+| [网络流行新词](https://pinyin.sogou.com/dict/detail/index/4) | 日常聊天及网络热词。 |
+| [股票金融词汇](https://pinyin.sogou.com/dict/detail/index/104671) | 股票、基金及投资术语。 |
+| [数学词汇大全](https://pinyin.sogou.com/dict/detail/index/15202) | 数学、统计及算法术语。 |
+| [计算机专业词库](https://pinyin.sogou.com/dict/cate/index/97) | 计算机软硬件相关词汇。 |
+| [电学电子词汇](https://pinyin.sogou.com/dict/detail/index/625) | 电子工程及 LED 相关术语。 |
+
+#### 导入与维护
+
+- [水杉官方词库仓库](https://github.com/metasequoiaime/msime-dictionary)：优先选用原生适配的扩展词库。
+- [深蓝词库转换](https://github.com/studyzy/imewlconverter)：用于将搜狗细胞词库（`.scel`）等转换为兼容的文本词库格式。
+- Rust 预览版的导入格式及覆盖规则需以实际版本为准。导入前备份个人词库，按需去重；不要直接假定导入重复词条可以覆盖原有词频。
+- 上述链接为候选词库来源，不代表已经导入或完成兼容性测试。
 
 ### Windhawk 插件
 
