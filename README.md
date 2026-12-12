@@ -83,9 +83,7 @@
 
 ### Oh My Posh 与 PowerShell 模块
 
-- Oh My Posh 使用 `onehalf.minimal.omp.json` 主题。主题通过 `session`、`path`、`git` 和 `status` 内置段显示用户与主机名、当前路径、Git 分支与工作区状态，以及上一条命令的退出状态。
-- PowerShell 启动时加载 [posh-vcpkg](https://github.com/microsoft/vcpkg/tree/master/scripts/posh-vcpkg)，为 `vcpkg` 提供命令补全。[PSReadLine](https://www.powershellgallery.com/packages/PSReadLine) 配置了历史命令预测及补全、撤销和历史搜索快捷键。
-- 用户模块目录另装有 [posh-git](https://www.powershellgallery.com/packages/posh-git)，可按需导入。
+- Oh My Posh 主题配置见 [`onehalf.minimal.omp.json`](installers/dependencies/PowerShell/onehalf.minimal.omp.json)。
 
 ### 水杉输入法词库
 
