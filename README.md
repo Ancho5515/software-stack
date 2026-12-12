@@ -85,37 +85,25 @@
 
 ### 水杉输入法词库
 
-以下为可按需选用的第三方及官方扩展词库，优先保留原生基础词库，补充缺失的日常词汇和专业术语。
+保留水杉原生基础词库，仅推荐以下与日常研发、软件开发、数学算法及股票研究相关的扩展词库。原生词库已整合雾凇、万象的相关数据，无需重复导入完整通用词库。
 
-#### 通用词库
-
-| 词库 | 用途 |
-| --- | --- |
-| [白霜拼音](https://github.com/gaboolic/rime-frost)（[发布页](https://github.com/gaboolic/rime-frost/releases/latest)） | 优先参考其通用词汇及词频数据。 |
-| [万象拼音词库数据](https://github.com/amzxyz/rime-wanxiang-data) | 通用词汇、多音字及词频优化参考。 |
-| [雾凇拼音](https://github.com/iDvel/rime-ice) | 通用拼音词库；注意与水杉原生词库重复。 |
-| [清华开放中文词库 THUOCL](https://github.com/thunlp/THUOCL) | 按领域补充中文词汇。 |
-| [Lexicon](https://github.com/skrik2/lexicon) | 补充通用词汇及网络用语。 |
-
-#### 专业词库
+#### 推荐扩展词库
 
 | 词库 | 用途 |
 | --- | --- |
 | [水杉 AI 与机器学习词库](https://github.com/metasequoiaime/msime-dictionary/tree/main/packs/ai_ml) | AI、大模型及机器学习术语。 |
 | [水杉编程词库](https://github.com/metasequoiaime/msime-dictionary/tree/main/packs/programming) | 编程与软件开发术语。 |
 | [A 股股票名称词库](https://pinyin.sogou.com/dict/detail/index/176291) | 股票名称。 |
-| [网络流行新词](https://pinyin.sogou.com/dict/detail/index/4) | 日常聊天及网络热词。 |
 | [股票金融词汇](https://pinyin.sogou.com/dict/detail/index/104671) | 股票、基金及投资术语。 |
 | [数学词汇大全](https://pinyin.sogou.com/dict/detail/index/15202) | 数学、统计及算法术语。 |
-| [计算机专业词库](https://pinyin.sogou.com/dict/cate/index/97) | 计算机软硬件相关词汇。 |
 | [电学电子词汇](https://pinyin.sogou.com/dict/detail/index/625) | 电子工程及 LED 相关术语。 |
 
 #### 导入与维护
 
-- [水杉官方词库仓库](https://github.com/metasequoiaime/msime-dictionary)：优先选用原生适配的扩展词库。
-- [深蓝词库转换](https://github.com/studyzy/imewlconverter)：用于将搜狗细胞词库（`.scel`）等转换为兼容的文本词库格式。
-- Rust 预览版的导入格式及覆盖规则需以实际版本为准。导入前备份个人词库，按需去重；不要直接假定导入重复词条可以覆盖原有词频。
-- 上述链接为候选词库来源，不代表已经导入或完成兼容性测试。
+- 优先通过[水杉官方词库仓库](https://github.com/metasequoiaime/msime-dictionary)获取原生适配的 AI 与编程词库。
+- 搜狗细胞词库（`.scel`）可使用[深蓝词库转换](https://github.com/studyzy/imewlconverter)转换为当前水杉版本支持的文本格式。
+- 导入前备份个人词库，按词语及拼音去重，优先保留原生词频；按领域分别导入，超过当前版本的导入限制时分批处理。
+- Rust 预览版的实际导入格式、容量限制与重复词条处理规则以安装版本为准；上述词库尚未逐一进行兼容性测试。
 
 ### Windhawk 插件
 
