@@ -44,7 +44,7 @@
 
 | 软件 | 简介 | 使用备注 |
 | --- | --- | --- |
-| [Windhawk](https://windhawk.net/) | Windows 和应用程序的 Mod 平台。 | 使用便携版，按需启用自研 Sidebar 的 Notepad4 内嵌侧栏、资源管理器多窗格及农历与节假日日历。 [插件及安装说明](#windhawk-插件) |
+| [Windhawk](https://windhawk.net/) | Windows 和应用程序的 Mod 平台。 | 使用离线版安装器自带的便携模式安装；按需启用自研 Sidebar 的 Notepad4 内嵌侧栏、资源管理器多窗格及农历与节假日日历。 [插件及安装说明](#windhawk-插件) |
 | [Bitwarden](https://bitwarden.com/download/) | 开源密码管理器，支持加密保管、密码生成、自动填充及跨设备同步。 | 集中管理账户凭据，使用独立强主密码及多因素认证是建议的安全实践。 |
 | [Snipaste](https://www.snipaste.com/download.html) | 截图、标注和屏幕贴图工具。 | 用于快速截图、信息标记及将参考内容固定在桌面。 |
 | [Ditto](https://github.com/sabrogden/Ditto) | Windows 剪贴板历史管理工具，支持历史记录搜索和重复粘贴。 | 用于提高文本复制、资料整理和重复输入的效率。 |
