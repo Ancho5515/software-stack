@@ -44,11 +44,11 @@
 
 | 软件 | 简介 | 使用备注 |
 | --- | --- | --- |
-| [Windhawk](https://windhawk.net/) | Windows 和应用程序的 Mod 平台。 | 使用便携版，按需启用自研 Sidebar 和农历与节假日日历。 [插件及安装说明](#windhawk-插件) |
+| [Windhawk](https://windhawk.net/) | Windows 和应用程序的 Mod 平台。 | 使用便携版，按需启用自研 Sidebar 的 Notepad4 内嵌侧栏、资源管理器多窗格及农历与节假日日历。 [插件及安装说明](#windhawk-插件) |
 | [Bitwarden](https://bitwarden.com/download/) | 开源密码管理器，支持加密保管、密码生成、自动填充及跨设备同步。 | 集中管理账户凭据，使用独立强主密码及多因素认证是建议的安全实践。 |
 | [Snipaste](https://www.snipaste.com/download.html) | 截图、标注和屏幕贴图工具。 | 用于快速截图、信息标记及将参考内容固定在桌面。 |
 | [Ditto](https://github.com/sabrogden/Ditto) | Windows 剪贴板历史管理工具，支持历史记录搜索和重复粘贴。 | 用于提高文本复制、资料整理和重复输入的效率。 |
-| [Listary](https://www.listary.com/download) | 轻量级 Windows 文件搜索与快捷启动工具，支持独立文件索引、拼音搜索及文件对话框集成。 | 用于快速查找文件、启动应用，以及通过 Quick Switch 自动同步资源管理器与文件选择对话框的目录。闭源软件，因其综合使用体验暂予保留。 |
+| [Listary](https://www.listary.com/download) | 轻量级 Windows 文件搜索与快捷启动工具，支持独立文件索引、拼音搜索及文件对话框集成。 | 用于快速查找文件、启动应用，以及通过 Quick Switch 自动同步资源管理器与文件选择对话框的目录。搭配自研 [Sidebar](#windhawk-插件) 的资源管理器多窗格，快速切换可跟随活动窗格（Listary 6.3.6.99 已验收）。闭源软件，因其综合使用体验暂予保留。 |
 | [7-Zip](https://www.7-zip.org/download.html) | 开源文件压缩与解压工具，支持 7z、ZIP 等格式。 | 用于日常文件打包、压缩与解压。 |
 
 ## 图像浏览与分析
@@ -113,10 +113,16 @@
 
 | 插件 | 用途 | 来源 |
 | --- | --- | --- |
-| [Sidebar](https://github.com/Ancho5515/sidebar)（自研） | 当前远端已实现 Notepad4 内嵌侧栏：多文档标签、新建与关闭文档、完整路径显示、双击标签定位文件、实时 Markdown 预览（含表格、代码块及 Mermaid）。 | [源码与安装说明](https://github.com/Ancho5515/sidebar/blob/master/README.md) |
+| [Sidebar · Notepad4 内嵌侧栏](https://github.com/Ancho5515/sidebar)（自研） | 多文档标签、新建与关闭文档、完整路径显示、双击标签定位文件、实时 Markdown 预览（含表格、代码块及 Mermaid）。 | [单文件源码](https://github.com/Ancho5515/sidebar/blob/master/notepad4-embedded-sidebar.wh.cpp) |
+| [Sidebar · 资源管理器多窗格](https://github.com/Ancho5515/sidebar)（自研） | 在原生 Explorer 内嵌左右双窗格、上下双窗格和四窗格，支持独立导航、共享目录树、跨窗格文件操作、工作区恢复及 Listary Quick Switch 跟随活动窗格。作为 Q-Dir 多窗格工作流的替代方案，无需另行启动文件管理器。 | [单文件源码](https://github.com/Ancho5515/sidebar/blob/master/explorer-multipane.wh.cpp) · [安装与使用](https://github.com/Ancho5515/sidebar/blob/master/docs/explorer-multipane/README.md) |
 | 农历与节假日日历（Lunar & Holiday Calendar） | 在 Windows 日历中标记节假日和补班。 | [Windhawk 模组源码 · dcsmf](https://github.com/ramensoftware/windhawk-mods/blob/main/mods/chinese-holiday-calendar.wh.cpp) |
 
-Sidebar 当前发布的 Mod 为 `notepad4-embedded-sidebar`，仓库名称已统一为 `sidebar`。安装时从[单文件源码](https://github.com/Ancho5515/sidebar/blob/master/notepad4-embedded-sidebar.wh.cpp)获取最新代码，按实际程序路径修改 `@include`，在 Windhawk 中编译启用。更多应用的支持范围以该仓库实际发布的 Mod 为准。
+[Sidebar 项目首页](https://github.com/Ancho5515/sidebar/blob/master/README.md)包含两个独立 Mod，可按需安装、更新和启停：
+
+- `notepad4-embedded-sidebar`：将单文件源码导入 Windhawk，按实际 Notepad4 路径修改 `@include`，编译启用。
+- `explorer-multipane`：将单文件源码导入 Windhawk，目标进程为 `explorer.exe`，编译启用后在资源管理器按 `Alt+空格` →「多窗格」切换布局；默认保持原生单窗格。需要 Listary 快速切换跟随活动窗格时使用 v0.3.4 或更新版本。
+
+如果 Windhawk 全局排除列表为 `*`，将对应宿主进程加入包含列表。具体兼容性、性能数据和验收边界以 Sidebar 仓库文档为准。
 
 本地依赖的归档与更新步骤见[安装包清单](installers/清单.md#依赖与插件)。
 
