@@ -4,25 +4,23 @@
 
 以轻量、高效、稳定、易维护为选择原则，优先考虑开源软件，并根据实际使用需求持续调整。
 
+- [开发与命令行](#开发与命令行) · [文本编辑与文档](#文本编辑与文档) · [AI 与语言辅助](#ai-与语言辅助)
+- [网络与下载](#网络与下载) · [安全与桌面效率](#安全与桌面效率) · [图像浏览与分析](#图像浏览与分析) · [音视频播放](#音视频播放) · [游戏与性能监控](#游戏与性能监控)
+- [维护说明](#维护说明) · [安装包清单](installers/清单.md) · [附录](#附录)
+
 ## 开发与命令行
 
 | 软件 | 简介 | 使用备注 |
 | --- | --- | --- |
 | [Git](https://git-scm.com/install/windows) | 分布式版本控制工具，用于管理代码、文档及项目变更历史。 | 日常项目版本管理，与 GitHub 配合使用。 |
-| [PowerShell](https://github.com/PowerShell/PowerShell) + [Oh My Posh](https://github.com/JanDeDobbeleer/oh-my-posh) | 命令行与脚本自动化环境，搭配可定制的终端提示符。 | PowerShell 负责命令执行和自动化，Oh My Posh 用于展示 Git 状态、路径等上下文信息。 |
+| [PowerShell](https://github.com/PowerShell/PowerShell) + [Oh My Posh](https://github.com/JanDeDobbeleer/oh-my-posh) | 命令行与脚本自动化环境，搭配可定制的终端提示符。 | PowerShell 负责命令执行和自动化，Oh My Posh 展示 Git 状态与路径等信息。 [终端配置](#oh-my-posh-与-powershell-模块) |
 | [WinMerge](https://winmerge.org/downloads/) | 开源文件与目录比较、差异分析及合并工具。 | 用于代码、配置文件和目录差异检查，可作为 Beyond Compare 的替代方案。 |
-
-### Oh My Posh 与 PowerShell 模块
-
-- Oh My Posh 使用 `onehalf.minimal.omp.json` 主题。主题通过 `session`、`path`、`git` 和 `status` 内置段显示用户与主机名、当前路径、Git 分支与工作区状态，以及上一条命令的退出状态。
-- PowerShell 启动时加载 [posh-vcpkg](https://github.com/microsoft/vcpkg/tree/master/scripts/posh-vcpkg)，为 `vcpkg` 提供命令补全。[PSReadLine](https://www.powershellgallery.com/packages/PSReadLine) 配置了历史命令预测及补全、撤销和历史搜索快捷键。
-- 用户模块目录另装有 [posh-git](https://www.powershellgallery.com/packages/posh-git)，可按需导入。
 
 ## 文本编辑与文档
 
 | 软件 | 简介 | 使用备注 |
 | --- | --- | --- |
-| [Notepad4](https://github.com/zufuliu/notepad4) | 轻量级 Windows 文本及代码编辑器，支持语法高亮、编码转换和文本搜索。 | 侧重启动速度、资源占用及大文件编辑。搭配 Windhawk 的 Notepad4 内嵌侧栏使用。 |
+| [Notepad4](https://github.com/zufuliu/notepad4) | 轻量级 Windows 文本及代码编辑器，支持语法高亮、编码转换和文本搜索。 | 侧重启动速度、资源占用及大文件编辑。搭配自研 [Sidebar](#windhawk-插件) 的 Notepad4 内嵌侧栏，实现多文档管理与 Markdown 预览。 |
 
 ## 网络与下载
 
@@ -46,7 +44,7 @@
 
 | 软件 | 简介 | 使用备注 |
 | --- | --- | --- |
-| [Windhawk](https://windhawk.net/) | Windows 和应用程序的 Mod 平台。 | 本机使用便携版。 [已启用的插件及来源](#windhawk-插件) |
+| [Windhawk](https://windhawk.net/) | Windows 和应用程序的 Mod 平台。 | 使用便携版，按需启用自研 Sidebar 和农历与节假日日历。 [插件及安装说明](#windhawk-插件) |
 | [Bitwarden](https://bitwarden.com/download/) | 开源密码管理器，支持加密保管、密码生成、自动填充及跨设备同步。 | 集中管理账户凭据，使用独立强主密码及多因素认证是建议的安全实践。 |
 | [Snipaste](https://www.snipaste.com/download.html) | 截图、标注和屏幕贴图工具。 | 用于快速截图、信息标记及将参考内容固定在桌面。 |
 | [Ditto](https://github.com/sabrogden/Ditto) | Windows 剪贴板历史管理工具，支持历史记录搜索和重复粘贴。 | 用于提高文本复制、资料整理和重复输入的效率。 |
@@ -83,6 +81,12 @@
 
 ## 附录
 
+### Oh My Posh 与 PowerShell 模块
+
+- Oh My Posh 使用 `onehalf.minimal.omp.json` 主题。主题通过 `session`、`path`、`git` 和 `status` 内置段显示用户与主机名、当前路径、Git 分支与工作区状态，以及上一条命令的退出状态。
+- PowerShell 启动时加载 [posh-vcpkg](https://github.com/microsoft/vcpkg/tree/master/scripts/posh-vcpkg)，为 `vcpkg` 提供命令补全。[PSReadLine](https://www.powershellgallery.com/packages/PSReadLine) 配置了历史命令预测及补全、撤销和历史搜索快捷键。
+- 用户模块目录另装有 [posh-git](https://www.powershellgallery.com/packages/posh-git)，可按需导入。
+
 ### 水杉输入法词库
 
 保留水杉原生基础词库，仅推荐以下与日常研发、软件开发、数学算法及股票研究相关的扩展词库。原生词库已整合雾凇、万象的相关数据，无需重复导入完整通用词库。
@@ -109,10 +113,12 @@
 
 | 插件 | 用途 | 来源 |
 | --- | --- | --- |
-| Notepad4 内嵌侧栏（自研） | 在 Notepad4 窗口内切换文档和预览 Markdown。 | [插件仓库](https://github.com/Ancho5515/notepad4-sidebar) |
+| [Sidebar](https://github.com/Ancho5515/sidebar)（自研） | 当前远端已实现 Notepad4 内嵌侧栏：多文档标签、新建与关闭文档、完整路径显示、双击标签定位文件、实时 Markdown 预览（含表格、代码块及 Mermaid）。 | [源码与安装说明](https://github.com/Ancho5515/sidebar/blob/master/README.md) |
 | 农历与节假日日历（Lunar & Holiday Calendar） | 在 Windows 日历中标记节假日和补班。 | [Windhawk 模组源码 · dcsmf](https://github.com/ramensoftware/windhawk-mods/blob/main/mods/chinese-holiday-calendar.wh.cpp) |
 
-侧栏插件的按需下载及更新步骤见[安装包清单](installers/清单.md#依赖与插件)。
+Sidebar 当前发布的 Mod 为 `notepad4-embedded-sidebar`，仓库名称已统一为 `sidebar`。安装时从[单文件源码](https://github.com/Ancho5515/sidebar/blob/master/notepad4-embedded-sidebar.wh.cpp)获取最新代码，按实际程序路径修改 `@include`，在 Windhawk 中编译启用。更多应用的支持范围以该仓库实际发布的 Mod 为准。
+
+本地依赖的归档与更新步骤见[安装包清单](installers/清单.md#依赖与插件)。
 
 ### 小飞机 HUD 配置与导入
 
