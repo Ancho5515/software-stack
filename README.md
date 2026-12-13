@@ -26,7 +26,8 @@
 
 | 软件 | 简介 | 使用备注 |
 | --- | --- | --- |
-| [FluxDown](https://github.com/zerx-lab/FluxDown) | 基于 Rust 的多协议下载管理器，支持并行下载、断点续传及浏览器扩展集成。 | 作为 IDM 的替代选择，重点关注浏览器下载接管与网页媒体嗅探能力。 |
+| [FluxDown](https://github.com/zerx-lab/FluxDown) | 基于 Rust 的多协议下载管理器，支持并行下载、断点续传及浏览器扩展集成。 | 作为 IDM 的替代选择，重点关注浏览器下载接管与网页媒体嗅探能力，搭配下方自研 Smart Range 插件增强多线程下载。 |
+| [Smart Range（智能分段）](https://github.com/Ancho5515/fluxdown-plugin-smart-range)（自研） | FluxDown 的 HTTP Range 增强插件，支持主动分段探测、目录级规则学习及下载中尝试多线程，探测失败时回退原生策略。 | 搭配 FluxDown 使用（最低 0.6.14）；下载慢时右键选择「尝试多线程（可能重下）」，无需提前暂停。通过 [Release](https://github.com/Ancho5515/fluxdown-plugin-smart-range/releases/latest) 安装 `.fxplug`；[官方市场收录进度](https://github.com/Ancho5515/fluxdown-plugin-smart-range/issues/5)。 |
 | [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev) | 开源图形化网络代理客户端，支持规则分流与代理配置管理。 | 用于日常网络代理及规则管理。 |
 | [Wireshark](https://www.wireshark.org/download.html) | 开源网络协议分析工具，支持数据包捕获、协议解析与过滤。 | 用于网络通信调试、协议分析及故障排查。 |
 
