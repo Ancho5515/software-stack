@@ -112,8 +112,8 @@
 | 插件 | 用途 | 来源 |
 | --- | --- | --- |
 | [Sidebar · Notepad4 内嵌侧栏](https://github.com/Ancho5515/sidebar)（自研） | 多文档标签、新建与关闭文档、完整路径显示、双击标签定位文件、实时 Markdown 预览（含表格、代码块及 Mermaid）。 | [单文件源码](https://github.com/Ancho5515/sidebar/blob/master/notepad4-embedded-sidebar.wh.cpp) |
-| [Sidebar · 资源管理器多窗格](https://github.com/Ancho5515/sidebar)（自研） | 在原生 Explorer 内嵌左右双窗格、上下双窗格和四窗格，支持独立导航、共享目录树、跨窗格文件操作、工作区恢复及 Listary Quick Switch 跟随活动窗格。作为 Q-Dir 多窗格工作流的替代方案，无需另行启动文件管理器。 | [单文件源码](https://github.com/Ancho5515/sidebar/blob/master/explorer-multipane.wh.cpp) · [安装与使用](https://github.com/Ancho5515/sidebar/blob/master/docs/explorer-multipane/README.md) |
-| [Sidebar · mpv.net 播放列表侧栏](https://github.com/Ancho5515/sidebar)（自研） | 右侧内嵌播放列表，支持 F8 切换、拖动调宽、搜索、文件及文件夹拖放、递归添加音视频、条目操作、当前项自动定位及已播放条目的总时长显示。普通窗口优先扩宽保留视频区域，全屏自动隐藏；直接使用进程内 libmpv，事件驱动更新列表，无需额外脚本或 IPC 配置。 | [单文件源码](https://github.com/Ancho5515/sidebar/blob/master/mpvnet-sidebar.wh.cpp) · [安装、截图与验收](https://github.com/Ancho5515/sidebar/blob/master/docs/mpvnet-sidebar/README.md) |
+| [Sidebar · 资源管理器多窗格](https://github.com/Ancho5515/sidebar)（自研） | 在原生 Explorer 内嵌左右双窗格、上下双窗格和四窗格，支持独立导航、共享目录树、跨窗格文件操作、工作区恢复及 Listary Quick Switch 跟随活动窗格。作为 Q-Dir 多窗格工作流的替代方案，无需另行启动文件管理器。 | [单文件源码](https://github.com/Ancho5515/sidebar/blob/master/explorer-multipane.wh.cpp) · [安装与使用](https://github.com/Ancho5515/sidebar/blob/master/docs/explorer-multipane.md) |
+| [Sidebar · mpv.net 播放列表侧栏](https://github.com/Ancho5515/sidebar)（自研） | 右侧内嵌播放列表，支持 F8 切换、拖动调宽、搜索、文件及文件夹拖放、递归添加音视频、条目操作、当前项自动定位及已播放条目的总时长显示。普通窗口优先扩宽保留视频区域，全屏自动隐藏；直接使用进程内 libmpv，事件驱动更新列表，无需额外脚本或 IPC 配置。 | [单文件源码](https://github.com/Ancho5515/sidebar/blob/master/mpvnet-sidebar.wh.cpp) · [安装与使用](https://github.com/Ancho5515/sidebar/blob/master/docs/mpvnet-sidebar.md) |
 | 农历与节假日日历（Lunar & Holiday Calendar） | 在 Windows 日历中标记节假日和补班。 | [Windhawk 模组源码 · dcsmf](https://github.com/ramensoftware/windhawk-mods/blob/main/mods/chinese-holiday-calendar.wh.cpp) |
 
 [Sidebar 项目首页](https://github.com/Ancho5515/sidebar/blob/master/README.md)包含三个独立 Mod，可按需安装、更新和启停：
@@ -122,7 +122,7 @@
 - `explorer-multipane`：将单文件源码导入 Windhawk，目标进程为 `explorer.exe`，编译启用后在资源管理器按 `Alt+空格` →「多窗格」切换布局；默认保持原生单窗格。需要 Listary 快速切换跟随活动窗格时使用 v0.3.4 或更新版本。
 - `mpvnet-sidebar`：将单文件源码导入 Windhawk，目标进程为 `mpvnet.exe`（x64），编译启用后启动 mpv.net；按 `F8` 展开或收起侧栏。使用进程内 libmpv，无需另装脚本、复制依赖或配置 IPC。v0.2.0 已有独立桌面实机验收记录；真实桌面鼠标拖放、复制路径与资源管理器定位、不同主题及 DPI 仍待补验。
 
-如果 Windhawk 全局排除列表为 `*`，将对应宿主进程加入包含列表。具体兼容性、性能数据和验收边界以 Sidebar 仓库文档为准。
+如果 Windhawk 全局排除列表为 `*`，将对应宿主进程加入包含列表。具体功能、安装方法、兼容性与已知限制以 Sidebar 各 Mod 说明文档为准。
 
 本地依赖的归档与更新步骤见[安装包清单](installers/清单.md#依赖与插件)。
 
