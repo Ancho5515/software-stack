@@ -44,7 +44,7 @@
 
 | 软件 | 简介 | 使用备注 |
 | --- | --- | --- |
-| [Windhawk](https://windhawk.net/) | Windows 和应用程序的 Mod 平台。 | 使用离线版安装器自带的便携模式安装；按需启用自研 Sidebar 的 Notepad4 内嵌侧栏、资源管理器多窗格及农历与节假日日历。 [插件及安装说明](#windhawk-插件) |
+| [Windhawk](https://windhawk.net/) | Windows 和应用程序的 Mod 平台。 | 使用离线版安装器自带的便携模式安装；按需启用自研 Sidebar 的 Notepad4 内嵌侧栏、资源管理器多窗格、mpv.net 播放列表侧栏，以及农历与节假日日历。 [插件及安装说明](#windhawk-插件) |
 | [Bitwarden](https://bitwarden.com/download/) | 开源密码管理器，支持加密保管、密码生成、自动填充及跨设备同步。 | 集中管理账户凭据，使用独立强主密码及多因素认证是建议的安全实践。 |
 | [Snipaste](https://www.snipaste.com/download.html) | 截图、标注和屏幕贴图工具。 | 用于快速截图、信息标记及将参考内容固定在桌面。 |
 | [Ditto](https://github.com/sabrogden/Ditto) | Windows 剪贴板历史管理工具，支持历史记录搜索和重复粘贴。 | 用于提高文本复制、资料整理和重复输入的效率。 |
@@ -63,7 +63,7 @@
 
 | 软件 | 简介 | 使用备注 |
 | --- | --- | --- |
-| [mpv.net](https://github.com/mpvnet-player/mpv.net) | 基于 mpv 的开源 Windows 视频播放器，提供图形界面与丰富的播放配置。 | 用于日常本地音视频播放，作为 PotPlayer 的轻量化开源替代方案。 |
+| [mpv.net](https://github.com/mpvnet-player/mpv.net) | 基于 mpv 的开源 Windows 视频播放器，提供图形界面与丰富的播放配置。 | 用于日常本地音视频播放，作为 PotPlayer 的轻量化开源替代方案。搭配自研 [Sidebar](#windhawk-插件) 的 mpv.net 播放列表侧栏，支持右侧内嵌列表、搜索、文件夹递归添加及 F8 展开或收起。 |
 
 ## 游戏与性能监控
 
@@ -113,12 +113,14 @@
 | --- | --- | --- |
 | [Sidebar · Notepad4 内嵌侧栏](https://github.com/Ancho5515/sidebar)（自研） | 多文档标签、新建与关闭文档、完整路径显示、双击标签定位文件、实时 Markdown 预览（含表格、代码块及 Mermaid）。 | [单文件源码](https://github.com/Ancho5515/sidebar/blob/master/notepad4-embedded-sidebar.wh.cpp) |
 | [Sidebar · 资源管理器多窗格](https://github.com/Ancho5515/sidebar)（自研） | 在原生 Explorer 内嵌左右双窗格、上下双窗格和四窗格，支持独立导航、共享目录树、跨窗格文件操作、工作区恢复及 Listary Quick Switch 跟随活动窗格。作为 Q-Dir 多窗格工作流的替代方案，无需另行启动文件管理器。 | [单文件源码](https://github.com/Ancho5515/sidebar/blob/master/explorer-multipane.wh.cpp) · [安装与使用](https://github.com/Ancho5515/sidebar/blob/master/docs/explorer-multipane/README.md) |
+| [Sidebar · mpv.net 播放列表侧栏](https://github.com/Ancho5515/sidebar)（自研） | 右侧内嵌播放列表，支持 F8 切换、拖动调宽、搜索、文件及文件夹拖放、递归添加音视频、条目操作、当前项自动定位及已播放条目的总时长显示。普通窗口优先扩宽保留视频区域，全屏自动隐藏；直接使用进程内 libmpv，事件驱动更新列表，无需额外脚本或 IPC 配置。 | [单文件源码](https://github.com/Ancho5515/sidebar/blob/master/mpvnet-sidebar.wh.cpp) · [安装、截图与验收](https://github.com/Ancho5515/sidebar/blob/master/docs/mpvnet-sidebar/README.md) |
 | 农历与节假日日历（Lunar & Holiday Calendar） | 在 Windows 日历中标记节假日和补班。 | [Windhawk 模组源码 · dcsmf](https://github.com/ramensoftware/windhawk-mods/blob/main/mods/chinese-holiday-calendar.wh.cpp) |
 
-[Sidebar 项目首页](https://github.com/Ancho5515/sidebar/blob/master/README.md)包含两个独立 Mod，可按需安装、更新和启停：
+[Sidebar 项目首页](https://github.com/Ancho5515/sidebar/blob/master/README.md)包含三个独立 Mod，可按需安装、更新和启停：
 
 - `notepad4-embedded-sidebar`：将单文件源码导入 Windhawk，按实际 Notepad4 路径修改 `@include`，编译启用。
 - `explorer-multipane`：将单文件源码导入 Windhawk，目标进程为 `explorer.exe`，编译启用后在资源管理器按 `Alt+空格` →「多窗格」切换布局；默认保持原生单窗格。需要 Listary 快速切换跟随活动窗格时使用 v0.3.4 或更新版本。
+- `mpvnet-sidebar`：将单文件源码导入 Windhawk，目标进程为 `mpvnet.exe`（x64），编译启用后启动 mpv.net；按 `F8` 展开或收起侧栏。使用进程内 libmpv，无需另装脚本、复制依赖或配置 IPC。v0.2.0 已有独立桌面实机验收记录；真实桌面鼠标拖放、复制路径与资源管理器定位、不同主题及 DPI 仍待补验。
 
 如果 Windhawk 全局排除列表为 `*`，将对应宿主进程加入包含列表。具体兼容性、性能数据和验收边界以 Sidebar 仓库文档为准。
 
